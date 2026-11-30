@@ -1,0 +1,1158 @@
+{
+  "public_schema_version": "1.0.0",
+  "case_id": "YC-TG177652771",
+  "version_caso": 1,
+  "version_curva": "CURVA-YC-TG177652771-V1-V1",
+  "fecha_corte": "2026-10-06",
+  "execution_mode": "LIVE",
+  "publication_status": "PUBLISHED",
+  "publication_authorized": true,
+  "published_at": "2026-11-30T00:59:55.893513+00:00",
+  "agentes": {
+    "elara": {
+      "estado": "ACEPTAR",
+      "decision": "ACEPTAR",
+      "datos_faltantes": []
+    },
+    "siena": {
+      "estado": "DATOS_VALIDOS"
+    },
+    "nash": {
+      "estado": "CALCULO_COMPLETADO"
+    },
+    "atenea": {
+      "estado": "DICTAMEN_TECNICO_VALIDADO"
+    }
+  },
+  "fuente": {
+    "source_mode": "BANXICO_SIE_LIVE"
+  },
+  "curva": {
+    "metodologia": "EXCEL_BOOTSTRAP_182D_V1",
+    "instrument_count": 10,
+    "max_absolute_repricing_error": 5.434145577964955e-9,
+    "pillars": [
+      {
+        "instrument_id": "C28",
+        "days": 23,
+        "spot_rate": 0.0625433917560798,
+        "observed_price": 9.959588,
+        "recalculated_price": 9.959588,
+        "iterations": 0,
+        "converged": true
+      },
+      {
+        "instrument_id": "C91",
+        "days": 86,
+        "spot_rate": 0.06528085470286422,
+        "observed_price": 9.844007,
+        "recalculated_price": 9.844007,
+        "iterations": 0,
+        "converged": true
+      },
+      {
+        "instrument_id": "C182",
+        "days": 177,
+        "spot_rate": 0.06795842111501983,
+        "observed_price": 9.671422,
+        "recalculated_price": 9.671422,
+        "iterations": 0,
+        "converged": true
+      },
+      {
+        "instrument_id": "C364",
+        "days": 344,
+        "spot_rate": 0.07148414755243372,
+        "observed_price": 9.350042,
+        "recalculated_price": 9.350042,
+        "iterations": 0,
+        "converged": true
+      },
+      {
+        "instrument_id": "C2Y",
+        "days": 667,
+        "spot_rate": 0.07786834680419312,
+        "observed_price": 8.718021,
+        "recalculated_price": 8.718021,
+        "iterations": 0,
+        "converged": true
+      },
+      {
+        "instrument_id": "MBONO_0_3",
+        "days": 1241,
+        "spot_rate": 0.08391182357445359,
+        "observed_price": 101.295974,
+        "recalculated_price": 101.29597399830429,
+        "iterations": 31,
+        "converged": true
+      },
+      {
+        "instrument_id": "MBONO_3_5",
+        "days": 2018,
+        "spot_rate": 0.08982489397749305,
+        "observed_price": 99.98886,
+        "recalculated_price": 99.98886000154997,
+        "iterations": 31,
+        "converged": true
+      },
+      {
+        "instrument_id": "MBONO_7_10",
+        "days": 3425,
+        "spot_rate": 0.09641226235544309,
+        "observed_price": 92.132531,
+        "recalculated_price": 92.13253100543415,
+        "iterations": 34,
+        "converged": true
+      },
+      {
+        "instrument_id": "MBONO_10_20",
+        "days": 5882,
+        "spot_rate": 0.10260695277247578,
+        "observed_price": 86.113823,
+        "recalculated_price": 86.1138229952312,
+        "iterations": 33,
+        "converged": true
+      },
+      {
+        "instrument_id": "MBONO_20_30",
+        "days": 10432,
+        "spot_rate": 0.10425778123317286,
+        "observed_price": 84.764733,
+        "recalculated_price": 84.76473300219804,
+        "iterations": 34,
+        "converged": true
+      }
+    ],
+    "curve_points": [
+      {
+        "days": 16,
+        "time_years": 0.044444444444444446,
+        "spot_rate": 0.06332503983369077,
+        "discount_factor": 0.9972334999042931,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "OVERNIGHT",
+        "right_pillar": "C28",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "instrument_id": "C28",
+        "days": 23,
+        "time_years": 0.06388888888888888,
+        "spot_rate": 0.0625433917560798,
+        "discount_factor": 0.9960737715828364,
+        "point_type": "PILLAR"
+      },
+      {
+        "days": 58,
+        "time_years": 0.16111111111111112,
+        "spot_rate": 0.06406420450429337,
+        "discount_factor": 0.989893583537321,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C28",
+        "right_pillar": "C91",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "instrument_id": "C91",
+        "days": 86,
+        "time_years": 0.2388888888888889,
+        "spot_rate": 0.06528085470286422,
+        "discount_factor": 0.9847740482450349,
+        "point_type": "PILLAR"
+      },
+      {
+        "days": 149,
+        "time_years": 0.41388888888888886,
+        "spot_rate": 0.06713455452666427,
+        "discount_factor": 0.9730448385265567,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C91",
+        "right_pillar": "C182",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "instrument_id": "C182",
+        "days": 177,
+        "time_years": 0.49166666666666664,
+        "spot_rate": 0.06795842111501983,
+        "discount_factor": 0.9676820290030589,
+        "point_type": "PILLAR"
+      },
+      {
+        "days": 198,
+        "time_years": 0.55,
+        "spot_rate": 0.06840177593649104,
+        "discount_factor": 0.9636904837125356,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C182",
+        "right_pillar": "C364",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 240,
+        "time_years": 0.6666666666666666,
+        "spot_rate": 0.06928848557943346,
+        "discount_factor": 0.9556135399104546,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C182",
+        "right_pillar": "C364",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 331,
+        "time_years": 0.9194444444444444,
+        "spot_rate": 0.07120968980580869,
+        "discount_factor": 0.9377026717593167,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C182",
+        "right_pillar": "C364",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "instrument_id": "C364",
+        "days": 344,
+        "time_years": 0.9555555555555556,
+        "spot_rate": 0.07148414755243372,
+        "discount_factor": 0.9351000533692139,
+        "point_type": "PILLAR"
+      },
+      {
+        "days": 380,
+        "time_years": 1.0555555555555556,
+        "spot_rate": 0.07219569917182486,
+        "discount_factor": 0.9278837885121418,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C364",
+        "right_pillar": "C2Y",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 422,
+        "time_years": 1.1722222222222223,
+        "spot_rate": 0.07302584272778119,
+        "discount_factor": 0.9193759099571369,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C364",
+        "right_pillar": "C2Y",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 513,
+        "time_years": 1.425,
+        "spot_rate": 0.07482448709901991,
+        "discount_factor": 0.9006327995165899,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C364",
+        "right_pillar": "C2Y",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 562,
+        "time_years": 1.5611111111111111,
+        "spot_rate": 0.07579298791430229,
+        "discount_factor": 0.8903766735846569,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C364",
+        "right_pillar": "C2Y",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 604,
+        "time_years": 1.6777777777777778,
+        "spot_rate": 0.07662313147025862,
+        "discount_factor": 0.8815010255428175,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C364",
+        "right_pillar": "C2Y",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "instrument_id": "C2Y",
+        "days": 667,
+        "time_years": 1.8527777777777779,
+        "spot_rate": 0.07786834680419312,
+        "discount_factor": 0.868050521583148,
+        "point_type": "PILLAR"
+      },
+      {
+        "days": 695,
+        "time_years": 1.9305555555555556,
+        "spot_rate": 0.07816315054908388,
+        "discount_factor": 0.8624370175903581,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C2Y",
+        "right_pillar": "MBONO_0_3",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 744,
+        "time_years": 2.066666666666667,
+        "spot_rate": 0.0786790571026427,
+        "discount_factor": 0.8526102493402907,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C2Y",
+        "right_pillar": "MBONO_0_3",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 786,
+        "time_years": 2.183333333333333,
+        "spot_rate": 0.07912126271997882,
+        "discount_factor": 0.8441858843521021,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C2Y",
+        "right_pillar": "MBONO_0_3",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 877,
+        "time_years": 2.436111111111111,
+        "spot_rate": 0.08007937489087379,
+        "discount_factor": 0.8259369919522628,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C2Y",
+        "right_pillar": "MBONO_0_3",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 926,
+        "time_years": 2.5722222222222224,
+        "spot_rate": 0.0805952814444326,
+        "discount_factor": 0.8161175648968065,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C2Y",
+        "right_pillar": "MBONO_0_3",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 968,
+        "time_years": 2.688888888888889,
+        "spot_rate": 0.08103748706176873,
+        "discount_factor": 0.8077073312464296,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C2Y",
+        "right_pillar": "MBONO_0_3",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1059,
+        "time_years": 2.941666666666667,
+        "spot_rate": 0.08199559923266368,
+        "discount_factor": 0.7895134776226199,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C2Y",
+        "right_pillar": "MBONO_0_3",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1108,
+        "time_years": 3.077777777777778,
+        "spot_rate": 0.0825115057862225,
+        "discount_factor": 0.7797372930480395,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C2Y",
+        "right_pillar": "MBONO_0_3",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1150,
+        "time_years": 3.1944444444444446,
+        "spot_rate": 0.08295371140355864,
+        "discount_factor": 0.7713715698181259,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "C2Y",
+        "right_pillar": "MBONO_0_3",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "instrument_id": "MBONO_0_3",
+        "days": 1241,
+        "time_years": 3.4472222222222224,
+        "spot_rate": 0.08391182357445359,
+        "discount_factor": 0.7532972902623514,
+        "point_type": "PILLAR"
+      },
+      {
+        "days": 1290,
+        "time_years": 3.5833333333333335,
+        "spot_rate": 0.0842847199061768,
+        "discount_factor": 0.7439639103336194,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_0_3",
+        "right_pillar": "MBONO_3_5",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1332,
+        "time_years": 3.7,
+        "spot_rate": 0.08460434533336812,
+        "discount_factor": 0.7359990642292691,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_0_3",
+        "right_pillar": "MBONO_3_5",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1423,
+        "time_years": 3.952777777777778,
+        "spot_rate": 0.08529686709228265,
+        "discount_factor": 0.7188572614982213,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_0_3",
+        "right_pillar": "MBONO_3_5",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1472,
+        "time_years": 4.088888888888889,
+        "spot_rate": 0.08566976342400587,
+        "discount_factor": 0.7096946064500553,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_0_3",
+        "right_pillar": "MBONO_3_5",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1514,
+        "time_years": 4.205555555555556,
+        "spot_rate": 0.08598938885119718,
+        "discount_factor": 0.7018797038654719,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_0_3",
+        "right_pillar": "MBONO_3_5",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1605,
+        "time_years": 4.458333333333333,
+        "spot_rate": 0.08668191061011171,
+        "discount_factor": 0.6850738580985286,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_0_3",
+        "right_pillar": "MBONO_3_5",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1654,
+        "time_years": 4.594444444444444,
+        "spot_rate": 0.08705480694183493,
+        "discount_factor": 0.6760981862712137,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_0_3",
+        "right_pillar": "MBONO_3_5",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1696,
+        "time_years": 4.711111111111111,
+        "spot_rate": 0.08737443236902624,
+        "discount_factor": 0.6684468346231691,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_0_3",
+        "right_pillar": "MBONO_3_5",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1787,
+        "time_years": 4.963888888888889,
+        "spot_rate": 0.08806695412794077,
+        "discount_factor": 0.6520053868423659,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_0_3",
+        "right_pillar": "MBONO_3_5",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1836,
+        "time_years": 5.1,
+        "spot_rate": 0.08843985045966399,
+        "discount_factor": 0.6432314214449748,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_0_3",
+        "right_pillar": "MBONO_3_5",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1878,
+        "time_years": 5.216666666666667,
+        "spot_rate": 0.0887594758868553,
+        "discount_factor": 0.6357559110724195,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_0_3",
+        "right_pillar": "MBONO_3_5",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 1969,
+        "time_years": 5.469444444444444,
+        "spot_rate": 0.08945199764576983,
+        "discount_factor": 0.6197044470805417,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_0_3",
+        "right_pillar": "MBONO_3_5",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "instrument_id": "MBONO_3_5",
+        "days": 2018,
+        "time_years": 5.605555555555555,
+        "spot_rate": 0.08982489397749305,
+        "discount_factor": 0.6111453743624515,
+        "point_type": "PILLAR"
+      },
+      {
+        "days": 2060,
+        "time_years": 5.722222222222222,
+        "spot_rate": 0.09002153183952141,
+        "discount_factor": 0.6042632765131688,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 2151,
+        "time_years": 5.975,
+        "spot_rate": 0.09044758054058286,
+        "discount_factor": 0.5895282179620251,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 2242,
+        "time_years": 6.227777777777778,
+        "spot_rate": 0.0908736292416443,
+        "discount_factor": 0.5750343109090345,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 2333,
+        "time_years": 6.480555555555555,
+        "spot_rate": 0.09129967794270574,
+        "discount_factor": 0.560781544407663,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 2424,
+        "time_years": 6.733333333333333,
+        "spot_rate": 0.09172572664376719,
+        "discount_factor": 0.5467697583251454,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 2515,
+        "time_years": 6.986111111111111,
+        "spot_rate": 0.09215177534482863,
+        "discount_factor": 0.5329986472623283,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 2606,
+        "time_years": 7.238888888888889,
+        "spot_rate": 0.09257782404589009,
+        "discount_factor": 0.5194677645229788,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 2697,
+        "time_years": 7.491666666666666,
+        "spot_rate": 0.09300387274695153,
+        "discount_factor": 0.5061765261264054,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 2788,
+        "time_years": 7.7444444444444445,
+        "spot_rate": 0.09342992144801297,
+        "discount_factor": 0.49312421485724445,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 2879,
+        "time_years": 7.997222222222222,
+        "spot_rate": 0.09385597014907442,
+        "discount_factor": 0.4803099843464694,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 2970,
+        "time_years": 8.25,
+        "spot_rate": 0.09428201885013586,
+        "discount_factor": 0.4677328631777056,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 3061,
+        "time_years": 8.502777777777778,
+        "spot_rate": 0.0947080675511973,
+        "discount_factor": 0.45539175901311035,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 3152,
+        "time_years": 8.755555555555556,
+        "spot_rate": 0.09513411625225876,
+        "discount_factor": 0.44328546273320296,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 3243,
+        "time_years": 9.008333333333333,
+        "spot_rate": 0.0955601649533202,
+        "discount_factor": 0.4314126525851089,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 3334,
+        "time_years": 9.261111111111111,
+        "spot_rate": 0.09598621365438165,
+        "discount_factor": 0.4197718983339075,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_3_5",
+        "right_pillar": "MBONO_7_10",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "instrument_id": "MBONO_7_10",
+        "days": 3425,
+        "time_years": 9.51388888888889,
+        "spot_rate": 0.09641226235544309,
+        "discount_factor": 0.40836166541181596,
+        "point_type": "PILLAR"
+      },
+      {
+        "days": 3516,
+        "time_years": 9.766666666666667,
+        "spot_rate": 0.09664169533385171,
+        "discount_factor": 0.3979081202533499,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 3698,
+        "time_years": 10.272222222222222,
+        "spot_rate": 0.09710056129066895,
+        "discount_factor": 0.37767192851961384,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 3880,
+        "time_years": 10.777777777777779,
+        "spot_rate": 0.09755942724748617,
+        "discount_factor": 0.3583067359159345,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 4062,
+        "time_years": 11.283333333333333,
+        "spot_rate": 0.09801829320430341,
+        "discount_factor": 0.3397845798688492,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 4244,
+        "time_years": 11.78888888888889,
+        "spot_rate": 0.09847715916112065,
+        "discount_factor": 0.32207784278750656,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 4426,
+        "time_years": 12.294444444444444,
+        "spot_rate": 0.09893602511793789,
+        "discount_factor": 0.30515928238288315,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 4608,
+        "time_years": 12.8,
+        "spot_rate": 0.09939489107475513,
+        "discount_factor": 0.2890020595684663,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 4790,
+        "time_years": 13.305555555555555,
+        "spot_rate": 0.09985375703157236,
+        "discount_factor": 0.2735797639974302,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 4972,
+        "time_years": 13.811111111111112,
+        "spot_rate": 0.1003126229883896,
+        "discount_factor": 0.25886643729568004,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 5154,
+        "time_years": 14.316666666666666,
+        "spot_rate": 0.10077148894520684,
+        "discount_factor": 0.24483659405394345,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 5336,
+        "time_years": 14.822222222222223,
+        "spot_rate": 0.10123035490202408,
+        "discount_factor": 0.23146524064554636,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 5518,
+        "time_years": 15.327777777777778,
+        "spot_rate": 0.1016892208588413,
+        "discount_factor": 0.21872789193951664,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 5700,
+        "time_years": 15.833333333333334,
+        "spot_rate": 0.10214808681565854,
+        "discount_factor": 0.20660058598122882,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_7_10",
+        "right_pillar": "MBONO_10_20",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "instrument_id": "MBONO_10_20",
+        "days": 5882,
+        "time_years": 16.33888888888889,
+        "spot_rate": 0.10260695277247578,
+        "discount_factor": 0.19505989671505647,
+        "point_type": "PILLAR"
+      },
+      {
+        "days": 6064,
+        "time_years": 16.844444444444445,
+        "spot_rate": 0.10267298591090367,
+        "discount_factor": 0.18524446369262593,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 6246,
+        "time_years": 17.35,
+        "spot_rate": 0.10273901904933154,
+        "discount_factor": 0.17591178425909895,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 6428,
+        "time_years": 17.855555555555554,
+        "spot_rate": 0.10280505218775943,
+        "discount_factor": 0.16703869186841874,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 6610,
+        "time_years": 18.36111111111111,
+        "spot_rate": 0.10287108532618731,
+        "discount_factor": 0.15860310247640264,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 6792,
+        "time_years": 18.866666666666667,
+        "spot_rate": 0.1029371184646152,
+        "discount_factor": 0.15058396540851024,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 6974,
+        "time_years": 19.372222222222224,
+        "spot_rate": 0.10300315160304307,
+        "discount_factor": 0.14296121638725257,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 7156,
+        "time_years": 19.877777777777776,
+        "spot_rate": 0.10306918474147096,
+        "discount_factor": 0.1357157326276588,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 7338,
+        "time_years": 20.383333333333333,
+        "spot_rate": 0.10313521787989885,
+        "discount_factor": 0.12882928991294584,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 7520,
+        "time_years": 20.88888888888889,
+        "spot_rate": 0.10320125101832672,
+        "discount_factor": 0.12228452156608907,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 7702,
+        "time_years": 21.394444444444446,
+        "spot_rate": 0.10326728415675461,
+        "discount_factor": 0.11606487923647955,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 7884,
+        "time_years": 21.9,
+        "spot_rate": 0.1033333172951825,
+        "discount_factor": 0.110154595424133,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 8066,
+        "time_years": 22.405555555555555,
+        "spot_rate": 0.10339935043361038,
+        "discount_factor": 0.10453864766712662,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 8248,
+        "time_years": 22.91111111111111,
+        "spot_rate": 0.10346538357203826,
+        "discount_factor": 0.09920272432096065,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 8430,
+        "time_years": 23.416666666666668,
+        "spot_rate": 0.10353141671046615,
+        "discount_factor": 0.09413319186151498,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 8612,
+        "time_years": 23.92222222222222,
+        "spot_rate": 0.10359744984889403,
+        "discount_factor": 0.08931706364606454,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 8794,
+        "time_years": 24.427777777777777,
+        "spot_rate": 0.10366348298732192,
+        "discount_factor": 0.08474197006955426,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 8976,
+        "time_years": 24.933333333333334,
+        "spot_rate": 0.1037295161257498,
+        "discount_factor": 0.08039613005590363,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 9158,
+        "time_years": 25.43888888888889,
+        "spot_rate": 0.10379554926417768,
+        "discount_factor": 0.07626832382663824,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 9340,
+        "time_years": 25.944444444444443,
+        "spot_rate": 0.10386158240260557,
+        "discount_factor": 0.07234786689154402,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 9522,
+        "time_years": 26.45,
+        "spot_rate": 0.10392761554103344,
+        "discount_factor": 0.0686245852083211,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 9704,
+        "time_years": 26.955555555555556,
+        "spot_rate": 0.10399364867946133,
+        "discount_factor": 0.06508879146045786,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 9886,
+        "time_years": 27.461111111111112,
+        "spot_rate": 0.10405968181788922,
+        "discount_factor": 0.06173126240464609,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 10068,
+        "time_years": 27.966666666666665,
+        "spot_rate": 0.1041257149563171,
+        "discount_factor": 0.05854321724112023,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "days": 10250,
+        "time_years": 28.47222222222222,
+        "spot_rate": 0.10419174809474498,
+        "discount_factor": 0.0555162969622336,
+        "point_type": "INTERPOLATED",
+        "left_pillar": "MBONO_10_20",
+        "right_pillar": "MBONO_20_30",
+        "source_method": "LINEAR_SPOT_RATE"
+      },
+      {
+        "instrument_id": "MBONO_20_30",
+        "days": 10432,
+        "time_years": 28.977777777777778,
+        "spot_rate": 0.10425778123317286,
+        "discount_factor": 0.05264254463649078,
+        "point_type": "PILLAR"
+      }
+    ]
+  },
+  "auditoria": {
+    "tecnicamente_valida": true,
+    "tolerancia": 1e-8,
+    "requiere_aprobacion_humana": true,
+    "lectura_curva": {
+      "forma": "ASCENDENTE",
+      "pendiente_corto_largo_bp": 417.1,
+      "descripcion": "La curva presenta una estructura ascendente: las tasas spot aumentan de forma general conforme se extiende el plazo.",
+      "implicacion_valuacion_riesgo": "La curva cuenta con evidencia técnica suficiente para utilizarse como insumo del ejercicio de valuación y sensibilidad del portafolio ficticio. La estructura por plazo debe conservarse al descontar flujos.",
+      "es_prediccion": false,
+      "es_recomendacion": false
+    }
+  },
+  "costos": {
+    "currency": "USD",
+    "pricing_status": "PARTIAL",
+    "known_cost_usd": 0.00039705,
+    "cost_completeness": "PARTIAL",
+    "total_variable_cost_usd": null,
+    "fixed_platform_costs_included": false,
+    "total_llm_calls": 1,
+    "total_input_tokens": 2201,
+    "total_output_tokens": 244,
+    "total_tokens": 2445,
+    "components": [
+      {
+        "component": "ORION",
+        "type": "DETERMINISTIC_COMPUTE",
+        "provider": "LOCAL",
+        "model": null,
+        "api_calls": 0,
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "cost_usd": 0,
+        "cost_status": "NOT_APPLICABLE",
+        "pricing_status": "NOT_APPLICABLE"
+      },
+      {
+        "component": "ELARA",
+        "type": "LLM",
+        "provider": "OpenAI",
+        "model": "gpt-6-luna",
+        "api_calls": 1,
+        "input_tokens": 2201,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 2198,
+        "output_tokens": 244,
+        "total_tokens": 2445,
+        "cost_usd": 0.00039705,
+        "cost_status": "ESTIMATED_FROM_VERIFIED_RATE",
+        "pricing_status": "AVAILABLE",
+        "pricing_effective_date": "2026-11-24"
+      },
+      {
+        "component": "SIENA",
+        "type": "MARKET_DATA",
+        "provider": "BANXICO",
+        "model": null,
+        "api_calls": 26,
+        "request_count": 26,
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "cost_usd": null,
+        "cost_status": "NOT_PRICED",
+        "pricing_status": "NOT_AVAILABLE"
+      },
+      {
+        "component": "NASH",
+        "type": "DETERMINISTIC_COMPUTE",
+        "provider": "LOCAL",
+        "model": null,
+        "api_calls": 0,
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "cost_usd": 0,
+        "cost_status": "NOT_APPLICABLE",
+        "pricing_status": "NOT_APPLICABLE"
+      },
+      {
+        "component": "ATENEA",
+        "type": "DETERMINISTIC_COMPUTE",
+        "provider": "LOCAL",
+        "model": null,
+        "api_calls": 0,
+        "input_tokens": 0,
+        "cached_input_tokens": 0,
+        "cache_write_tokens": 0,
+        "output_tokens": 0,
+        "total_tokens": 0,
+        "cost_usd": 0,
+        "cost_status": "NOT_APPLICABLE",
+        "pricing_status": "NOT_APPLICABLE"
+      }
+    ]
+  },
+  "indicadores": {
+    "mape_repricing_pct": null,
+    "technical_valid_curves_pct": null,
+    "technical_processing_minutes": 0.31
+  }
+}
