@@ -140,3 +140,13 @@ def test_public_kpi_derivations_use_only_published_evidence():
  assert "Evidencia derivada de ${derivedMape.instruments} instrumentos publicados" in js and "Evidencia insuficiente" in js
  assert "technical_processing_minutes" in js and "timestamps suficientes" in js
  assert "Number.isFinite(processing)?`${number(processing)} min`:'—'" in js
+
+
+def test_public_case_deep_link_selection_contract_is_present():
+ js=(build()/"app.js").read_text(encoding="utf-8")
+ assert "new URLSearchParams(window.location.search)" in js
+ assert "findIndex(item=>item.case_id===requestedCase)" in js
+ assert "requestedIndex>=0?requestedIndex:0" in js
+ assert "history.replaceState" in js
+ assert "updateCaseUrl(cases[index].case_id)" in js
+ assert "Costo conocido (USD)" in js
