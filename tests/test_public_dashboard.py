@@ -126,7 +126,7 @@ def test_audit_reading_is_excluded_from_generic_facts_and_micro_costs_keep_preci
  assert "[object Object]" not in js
  usd_source=js[js.index('const usd='):js.index('const roles=')]
  result=subprocess.run(["node","-e",usd_source+"console.log(JSON.stringify([usd(0),usd(0.00036505),usd(0.005),usd(0.01),usd(1.25)]))"],check=True,capture_output=True,text=True)
- assert json.loads(result.stdout)==["$0.00","$0.000365","$0.005","$0.01","$1.25"]
+ assert json.loads(result.stdout)==["USD 0.00","USD 0.000365","USD 0.005","USD 0.01","USD 1.25"]
  assert "Pricing parcial · existen componentes no tarifados" in js and "No tarifado" in js
 
 def test_public_kpi_derivations_use_only_published_evidence():
